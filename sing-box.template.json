@@ -141,7 +141,7 @@
         "type": "remote",
         "tag": "steam-sdr-ip",
         "format": "source",
-        "url": "https://raw.githubusercontent.com/zclkkk/sing-box-configs/refs/heads/main/steam-sdr.json",
+        "url": "https://raw.githubusercontent.com/Fox-yun/sing-box-configs/refs/heads/main/steam-sdr.json",
         "http_client": "rule-download"
       },
       {
